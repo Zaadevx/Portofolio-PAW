@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Metadata Dasar -->
+    <title>Profil Diri - Muhammad Zadit Taqwa Indana Zulva</title>
+    <meta name="description" content="Halaman profil diri Muhammad Zadit Taqwa Indana Zulva, mahasiswa Teknik Informatika UIN Sunan Gunung Djati Bandung, berisi biodata dan daftar mata kuliah semester ini.">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Profil Diri - Muhammad Zadit Taqwa Indana Zulva">
+    <meta property="og:description" content="Halaman profil diri Muhammad Zadit Taqwa Indana Zulva, mahasiswa Teknik Informatika UIN Sunan Gunung Djati Bandung, berisi biodata dan daftar mata kuliah semester ini.">
+    <meta property="og:image" content="foto.jpg">
+    <meta property="og:type" content="profile">
+
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f5f7fa;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: var(--accent-color);
+            padding: 0.75rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav ul li a:hover,
+        nav ul li a:focus {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+        }
+
+        section h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        section h3 {
+            color: var(--accent-color);
+            margin: 1rem 0 0.5rem;
+        }
+
+        .profil-wrapper {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .profil-wrapper img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid var(--accent-color);
+        }
+
+        .biodata-list {
+            list-style: none;
+        }
+
+        .biodata-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .biodata-list strong {
+            display: inline-block;
+            width: 140px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+        }
+
+        caption {
+            text-align: left;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 0.6rem 0.8rem;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f6fa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--primary-color);
+            color: #fff;
+        }
+
+        footer a {
+            color: #9fd3ff;
+        }
+
+        @media (max-width: 600px) {
+            .profil-wrapper {
+                flex-direction: column;
+                text-align: center;
+            }
+            .biodata-list strong {
+                width: auto;
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Muhammad Zadit Taqwa Indana Zulva</h1>
+        <p>Mahasiswa Program Studi Teknik Informatika - UIN Sunan Gunung Djati Bandung</p>
+    </header>
+
+    <nav aria-label="Navigasi utama">
+        <ul>
+            <li><a href="#biodata">Biodata</a></li>
+            <li><a href="#tentang">Tentang Saya</a></li>
+            <li><a href="#matkul">Mata Kuliah</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="biodata" aria-labelledby="biodata-heading">
+            <h2 id="biodata-heading">Biodata Diri</h2>
+            <div class="profil-wrapper">
+                <img src="foto.jpg"
+                     alt="Foto Muhammad Zadit Taqwa Indana Zulva mengenakan beskap hitam dan ikat kepala batik, berdiri di taman pada malam hari">
+                <ul class="biodata-list">
+                    <li><strong>Nama</strong>: Muhammad Zadit Taqwa Indana Zulva</li>
+                    <li><strong>NIM</strong>: 1247050034</li>
+                    <li><strong>Program Studi</strong>: S1 - Teknik Informatika</li>
+                    <li><strong>Universitas</strong>: UIN Sunan Gunung Djati Bandung</li>
+                    <li><strong>Tempat, Tgl Lahir</strong>: Bandung, 28 Agustus 2005</li>
+                    <li><strong>Email</strong>: zadit028@gmail.com</li>
+                    <li><strong>Domisili</strong>: Bandung, Jawa Barat</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="tentang" aria-labelledby="tentang-heading">
+            <h2 id="tentang-heading">Tentang Saya</h2>
+            <p>
+                Halo! Saya seorang mahasiswa Teknik Informatika yang tertarik pada bidang
+                pengembangan perangkat lunak, khususnya pengembangan aplikasi web dan mobile.
+                Saya senang mempelajari teknologi baru, membangun proyek-proyek kecil untuk
+                mengasah kemampuan coding, serta memahami bagaimana sistem dan basis data
+                bekerja di balik sebuah aplikasi.
+            </p>
+
+            <h3>Minat</h3>
+            <p>Pengembangan Web, Pengembangan Aplikasi Mobile, Basis Data, Kecerdasan Buatan</p>
+
+            <h3>Skill</h3>
+            <p>HTML, CSS, JavaScript, Basis Data, Problem Solving</p>
+        </section>
+
+        <section id="matkul" aria-labelledby="matkul-heading">
+            <h2 id="matkul-heading">Mata Kuliah Semester Ini</h2>
+            <table>
+                <caption>Daftar Mata Kuliah Semester Ganjil 2026/2027 (Semester 5) &mdash; Total 21 SKS</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">No</th>
+                        <th scope="col">Nama Mata Kuliah</th>
+                        <th scope="col">Kelas</th>
+                        <th scope="col">SKS</th>
+                        <th scope="col">Jadwal</th>
+                        <th scope="col">Dosen Pengampu</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Manajemen Basis Data</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Senin, 07:00-09:30 (R.4.09)</td>
+                        <td>Wildan Budiawan Zulfikar, S.T., M.Kom.</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jaringan Komputer</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Kamis, 07:00-09:30 (R.4.10)</td>
+                        <td>Cecep Nurul Alam, M.T.</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Pengembangan Aplikasi Web</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Jumat, 09:30-12:00 (Gedung R.3.9)</td>
+                        <td>Muhammad Deden Firdaus, S.T., M.Kom.</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Intelegensia Buatan</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Selasa, 12:40-15:10 (R.4.10)</td>
+                        <td>Jumadi, S.T., M.Cs.</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Pengembangan Aplikasi Mobile</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Kamis, 12:40-15:10 (R.4.12)</td>
+                        <td>H. Aldy Rialdy Atmadja, M.T.</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Interaksi Manusia dan Komputer</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Rabu, 09:30-12:00 (R.4.01)</td>
+                        <td>Dr. Cepy Slamet, S.T., M.Kom.</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Manajemen Proyek Perangkat Lunak</td>
+                        <td>B</td>
+                        <td>3</td>
+                        <td>Senin, 09:30-12:00 (R.4.01)</td>
+                        <td>Agung Wahana, S.E., M.T.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="kontak" aria-labelledby="kontak-heading">
+            <h2 id="kontak-heading">Kontak &amp; Tautan</h2>
+            <p>Silakan hubungi saya melalui email atau kunjungi profil profesional saya:</p>
+            <ul>
+                <li>Email: <a href="mailto:zadit028@gmail.com">zadit028@gmail.com</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/muhammad-zadit-taqwa-i-ndana-zulva-362825363/" target="_blank" rel="noopener noreferrer">linkedin.com/in/muhammad-zadit-taqwa</a></li>
+                <li>GitHub: <a href="https://github.com/Zaadevx" target="_blank" rel="noopener noreferrer">github.com/Zaadevx</a></li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Zadit Taqwa Indana Zulva. Dibuat untuk Tugas HTML5.</p>
+    </footer>
+
+</body>
+</html>

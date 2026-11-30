@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daftar Tugas Kuliah - Tugas PAW Pertemuan 6</title>
+  <link rel="stylesheet" href="../src/tugas-paw-6/style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="back-link">&larr; Kembali ke Portofolio</a>
+      <div class="title-row">
+        <h1 id="app-title">Daftar Tugas Kuliah</h1>
+        <span id="app-version" class="version-badge">v1.0.0</span>
+      </div>
+      <p>Aplikasi Manajemen Tugas Kuliah (TypeScript, Vite &amp; LocalStorage)</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Tambah Tugas Baru</h2>
+      <form id="task-form">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="task-title">Judul Tugas</label>
+            <input type="text" id="task-title" placeholder="Contoh: Laporan Git Workflow" required />
+          </div>
+          <div class="form-group">
+            <label for="task-course">Mata Kuliah</label>
+            <input type="text" id="task-course" placeholder="Contoh: Pengembangan Aplikasi Web" required />
+          </div>
+          <div class="form-group">
+            <label for="task-deadline">Deadline</label>
+            <input type="date" id="task-deadline" required />
+          </div>
+          <div class="form-group">
+            <label for="task-priority">Prioritas</label>
+            <select id="task-priority">
+              <option value="Tinggi">Tinggi</option>
+              <option value="Sedang" selected>Sedang</option>
+              <option value="Rendah">Rendah</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn-primary">+ Tambah Tugas</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <div>
+          <h2>Daftar Tugas</h2>
+          <p id="task-counter" class="counter-text">Total: 0 tugas</p>
+        </div>
+        <div class="filter-group">
+          <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+          <button type="button" class="filter-btn" data-filter="pending">Belum Selesai</button>
+          <button type="button" class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Muhammad Zadit Taqwa Indana Zulva &bull; Tugas Pertemuan 6 PAW</p>
+  </footer>
+
+  <script type="module" src="../src/tugas-paw-6/main.ts"></script>
+</body>
+</html>
